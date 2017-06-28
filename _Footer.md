@@ -1,3 +1,1 @@
-Computational Infrastructure for Geodynamics - University of California, Davis
-
-geodynamics.org
+Computational Infrastructure for Geodynamics - University of California, Davis - geodynamics.org
